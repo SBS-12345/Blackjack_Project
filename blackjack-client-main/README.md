@@ -1,3 +1,5 @@
+### While the code is still functional, I cannot run the game anymore as I belive that the base server was taken down ###
+
 # Blackjack Client
 
 Connects to a RESTful Blackjack server to play blackjack.
